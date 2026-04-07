@@ -44,8 +44,8 @@ npm run dev
 ```
 
 
-Open your web browser and navigate to:
-👉 **[http://localhost:5173](http://localhost:5173)**
+Open your web browser and navigate to your localhost.
+<!-- 👉 **[http://localhost:5173](http://localhost:5173)** -->
 
 *You will instantly see the dashboard connect to the backend system. Use the Control Center buttons to inject heavy traffic into the queue and watch the worker nodes digest the load in real-time!*
 
