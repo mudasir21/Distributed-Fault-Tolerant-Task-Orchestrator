@@ -1,4 +1,5 @@
-# Project Workflow: Distributed Fault-Tolerant Task Orchestrator
+<!-- # Project Workflow: Distributed Fault-Tolerant Task Orchestrator -->
+# Project Workflow
 
 This project is a distributed background job processing engine. It provides a highly reliable architecture for applications that need to offload heavy, time-consuming tasks (like processing payments, generating AI inferences, or mass-emailing) seamlessly into the background without making the user wait. 
 
@@ -10,7 +11,6 @@ This project is a distributed background job processing engine. It provides a hi
 - **Self-Heals:** If a server literally loses power mid-task, an automated Watchdog scanner locates the orphaned task and securely hands it over to a healthy server.
 - **Streams Live Telemetry:** Provides a highly dynamic React dashboard that consumes Server-Sent Events (SSE) to paint a live picture of queue depths, dead-letters, and active worker load-distribution.
 
----
 
 ## Give it a try!
 Requirements:
