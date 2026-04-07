@@ -1,0 +1,22 @@
+# === Java / Maven ===
+orchestrator-backend/target/
+*.class
+*.jar
+*.war
+*.log
+.idea/
+*.iml
+
+# === Node / React ===
+orchestrator-dashboard/node_modules/
+orchestrator-dashboard/dist/
+
+# === Environment ===
+.env
+
+# === OS ===
+.DS_Store
+Thumbs.db
+implementation_plan.md 
+PROJECT DETAILS.md
+README.md

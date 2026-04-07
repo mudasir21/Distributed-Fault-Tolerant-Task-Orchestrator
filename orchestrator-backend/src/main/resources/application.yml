@@ -1,0 +1,42 @@
+spring:
+  application:
+    name: orchestrator-backend
+
+  datasource:
+    url: jdbc:postgresql://localhost:5432/orchestrator
+    username: orchestrator
+    password: orchestrator_secret
+    driver-class-name: org.postgresql.Driver
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: false
+    properties:
+      hibernate:
+        dialect: org.hibernate.dialect.PostgreSQLDialect
+        format_sql: true
+
+  data:
+    redis:
+      host: localhost
+      port: 6379
+
+  threads:
+    virtual:
+      enabled: true
+
+server:
+  port: 8080
+
+orchestrator:
+  stream:
+    name: task-stream
+    group: worker-group
+  worker:
+    consumer-name: worker-${random.uuid}
+    visibility-timeout-ms: 30000
+    max-retries: 5
+    base-retry-delay-ms: 1000
+  metrics:
+    window-minutes: 5
